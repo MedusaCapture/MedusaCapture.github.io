@@ -20,6 +20,17 @@ const P3 = "Tri-Du Ardres 2026";
 const P4 = "Focus on Youn";
 
 const PORTFOLIO = [
+  // Porsche club Francorchamps days 2026
+  { src: "images/portfolio/porsche-francorchamps-2026/porsche-01.jpg", titre: "Casque et gants sur le toit", serie: P1 },
+  { src: "images/portfolio/porsche-francorchamps-2026/porsche-02.jpg", titre: "Vue plongeante sur la voie des stands", serie: P1 },
+  { src: "images/portfolio/porsche-francorchamps-2026/porsche-03.jpg", titre: "Phares allumés sous les sapins", serie: P1 },
+  { src: "images/portfolio/porsche-francorchamps-2026/porsche-04.jpg", titre: "Sortie des stands", serie: P1 },
+  { src: "images/portfolio/porsche-francorchamps-2026/porsche-05.jpg", titre: "Filé, dossard 146", serie: P1 },
+  { src: "images/portfolio/porsche-francorchamps-2026/porsche-06.jpg", titre: "GT3 RS, dossard 104", serie: P1 },
+  { src: "images/portfolio/porsche-francorchamps-2026/porsche-07.jpg", titre: "Trois 356 côte à côte", serie: P1 },
+  { src: "images/portfolio/porsche-francorchamps-2026/porsche-08.jpg", titre: "En file dans le virage", serie: P1 },
+  { src: "images/portfolio/porsche-francorchamps-2026/porsche-09.jpg", titre: "Vue d'en haut, dossard 114", serie: P1 },
+
   // Tri-Du Ardres 2026
   { src: "images/portfolio/tri-du-ardres-2026/ardres-01.jpg", titre: "Concentration avant le départ", serie: P3 },
   { src: "images/portfolio/tri-du-ardres-2026/ardres-02.jpg", titre: "Rafraîchissement en zone de transition", serie: P3 },
@@ -34,9 +45,6 @@ const PORTFOLIO = [
   { src: "images/portfolio/tri-du-ardres-2026/ardres-11.jpg", titre: "Dossard 277, duathlon", serie: P3 },
 
   // Photos d'exemple, à remplacer par vos images
-  { src: "images/portfolio/photo-01.svg", titre: "Sans titre I",    serie: P1 },
-  { src: "images/portfolio/photo-02.svg", titre: "Sans titre II",   serie: P1 },
-  { src: "images/portfolio/photo-03.svg", titre: "Sans titre III",  serie: P1 },
   { src: "images/portfolio/photo-04.svg", titre: "Sans titre IV",   serie: P2 },
   { src: "images/portfolio/photo-05.svg", titre: "Sans titre V",    serie: P2 },
   { src: "images/portfolio/photo-08.svg", titre: "Sans titre VIII", serie: P4 },
