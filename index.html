@@ -34,9 +34,12 @@
   <main>
     <!-- ACCUEIL -->
     <section class="hero" id="accueil">
-      <figure class="hero__img">
-        <img src="images/hero.svg" alt="Photographie de Médusa">
-      </figure>
+      <div class="hero__slides" id="slides" role="region" aria-roledescription="carrousel" aria-label="Photos de couverture"></div>
+      <div class="hero__controls" id="slides-controls" hidden>
+        <button class="hero__arrow" id="slide-prev" aria-label="Photo précédente">‹</button>
+        <div class="hero__dots" id="slide-dots"></div>
+        <button class="hero__arrow" id="slide-next" aria-label="Photo suivante">›</button>
+      </div>
       <div class="hero__text">
         <h1>Médusa</h1>
         <p>Photographe. Tout ce que je regarde se fige.</p>

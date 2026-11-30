@@ -34,6 +34,61 @@
   );
   document.querySelectorAll("main section[id]").forEach((s) => io.observe(s));
 
+  /* Carrousel de couverture */
+  const slides = $("#slides");
+  const dots = $("#slide-dots");
+  let actuelle = 0, minuteur = null;
+  const imgs = COUVERTURES.map((c, i) => {
+    const img = document.createElement("img");
+    img.className = "hero__slide" + (i === 0 ? " is-active" : "");
+    img.src = c.src;
+    img.alt = c.alt || "";
+    if (c.position) img.style.objectPosition = c.position;
+    if (i > 0) { img.loading = "lazy"; img.setAttribute("aria-hidden", "true"); }
+    slides.appendChild(img);
+    return img;
+  });
+  const montre = (n) => {
+    actuelle = (n + imgs.length) % imgs.length;
+    imgs.forEach((img, i) => {
+      img.classList.toggle("is-active", i === actuelle);
+      img.toggleAttribute("aria-hidden", i !== actuelle);
+      if (i === actuelle) img.loading = "eager";
+    });
+    dots.querySelectorAll("button").forEach((d, i) => d.setAttribute("aria-current", i === actuelle));
+  };
+  if (imgs.length > 1) {
+    $("#slides-controls").hidden = false;
+    imgs.forEach((_, i) => {
+      const d = document.createElement("button");
+      d.setAttribute("aria-label", `Photo ${i + 1} sur ${imgs.length}`);
+      d.setAttribute("aria-current", i === 0);
+      d.addEventListener("click", () => { montre(i); relance(); });
+      dots.appendChild(d);
+    });
+    $("#slide-prev").addEventListener("click", () => { montre(actuelle - 1); relance(); });
+    $("#slide-next").addEventListener("click", () => { montre(actuelle + 1); relance(); });
+    // Défilement automatique toutes les 6 s, en pause au survol ou si l'onglet est caché
+    const auto = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const arrete = () => { clearInterval(minuteur); minuteur = null; };
+    const relance = () => { arrete(); if (auto) minuteur = setInterval(() => montre(actuelle + 1), 6000); };
+    const hero = $(".hero");
+    hero.addEventListener("mouseenter", arrete);
+    hero.addEventListener("mouseleave", relance);
+    hero.addEventListener("focusin", arrete);
+    document.addEventListener("visibilitychange", () => (document.hidden ? arrete() : relance()));
+    // Balayage sur téléphone
+    let x0 = null;
+    hero.addEventListener("touchstart", (e) => (x0 = e.touches[0].clientX), { passive: true });
+    hero.addEventListener("touchend", (e) => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 50) { montre(actuelle + (dx < 0 ? 1 : -1)); relance(); }
+      x0 = null;
+    });
+    relance();
+  }
+
   /* Portfolio */
   const gallery = $("#gallery");
   PORTFOLIO.forEach((p, i) => {
@@ -170,7 +225,7 @@
   });
 
   // Profondeur : l'image d'accueil et le portrait défilent plus lentement
-  const heroImg = document.querySelector(".hero__img img");
+  const heroImg = document.querySelector(".hero__slides");
   const heroTxt = document.querySelector(".hero__text");
   const aboutImg = document.querySelector(".about__img img");
   const about = document.querySelector(".about");

@@ -12,6 +12,13 @@ const SITE = {
   instagram: "medusa.raw",
 };
 
+/* Photos de couverture (carrousel en haut de page).
+   Ajoutez une ligne par photo, elles défilent dans cet ordre.
+   "position" règle le cadrage : "50% 50%" = centre, "30% 50%" = décale vers la gauche… */
+const COUVERTURES = [
+  { src: "images/couverture/porsche-146.jpg", alt: "Porsche 911 grise en filé sur le circuit de Spa-Francorchamps, dossard 146", position: "50% 55%" },
+];
+
 /* Portfolio — "serie" = le projet ; chaque projet devient un filtre au-dessus de la galerie.
    Pour ajouter une photo à un projet, copiez une ligne et écrivez le nom du projet à l'identique. */
 const P1 = "Porsche club Francorchamps days 2026";
