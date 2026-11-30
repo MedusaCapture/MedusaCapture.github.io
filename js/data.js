@@ -70,7 +70,6 @@ const PORTFOLIO = [
   { src: "images/portfolio/focus-on-youn/youn-04.jpg", titre: "Lacer ses pointes", serie: P4 },
   { src: "images/portfolio/focus-on-youn/youn-05.jpg", titre: "Face au stade", serie: P4 },
   { src: "images/portfolio/focus-on-youn/youn-06.jpg", titre: "La foulée", serie: P4 },
-  { src: "images/portfolio/focus-on-youn/youn-07.jpg", titre: "Pleine vitesse", serie: P4 },
   { src: "images/portfolio/focus-on-youn/youn-08.jpg", titre: "Gorgée d'eau", serie: P4 },
   { src: "images/portfolio/focus-on-youn/youn-09.jpg", titre: "Pause sur la piste", serie: P4 },
 ];
