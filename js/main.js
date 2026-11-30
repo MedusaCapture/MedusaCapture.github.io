@@ -126,3 +126,71 @@
     shop.appendChild(el);
   });
 })();
+
+/* ==========================================================
+   Animations au défilement
+   ========================================================== */
+(() => {
+  const reduit = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduit || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("anim");
+
+  // Éléments qui apparaissent, avec un léger décalage entre voisins
+  const groupes = [
+    [".section__head .lead"],
+    [".filters"],
+    [".print", 0.12],
+    [".shop__note"],
+    [".about__img"],
+    [".about__text p", 0.1],
+    [".contact .lead"],
+    [".contact__links"],
+  ];
+  groupes.forEach(([sel, pas]) => {
+    document.querySelectorAll(sel).forEach((el, i) => {
+      el.classList.add("reveal");
+      if (typeof pas === "number") el.style.setProperty("--d", (i % 4) * pas + "s");
+    });
+  });
+
+  const vus = new IntersectionObserver(
+    (entries) => entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      const cible = e.target.dataset.titre ? e.target.querySelector(":scope > h2") : e.target;
+      cible.classList.add("is-in");
+      vus.unobserve(e.target);
+    }),
+    { rootMargin: "0px 0px -12% 0px", threshold: 0.05 }
+  );
+  document.querySelectorAll(".reveal, .gallery__item").forEach((el) => vus.observe(el));
+  // Un titre masqué n'est pas « vu » par le navigateur : on surveille son conteneur
+  document.querySelectorAll(".section h2").forEach((h) => {
+    h.parentElement.dataset.titre = "1";
+    vus.observe(h.parentElement);
+  });
+
+  // Profondeur : l'image d'accueil et le portrait défilent plus lentement
+  const heroImg = document.querySelector(".hero__img img");
+  const heroTxt = document.querySelector(".hero__text");
+  const aboutImg = document.querySelector(".about__img img");
+  const about = document.querySelector(".about");
+  let attente = false;
+  const bouge = () => {
+    attente = false;
+    const y = window.scrollY, h = window.innerHeight;
+    if (y < h * 1.2) {
+      heroImg.style.transform = `translateY(${y * 0.35}px) scale(1.08)`;
+      heroTxt.style.transform = `translateY(${y * -0.12}px)`;
+      heroTxt.style.opacity = Math.max(0, 1 - y / (h * 0.8));
+    }
+    const r = about.getBoundingClientRect();
+    if (r.top < h && r.bottom > 0) {
+      const p = (r.top + r.height / 2 - h / 2) / h; // -1 … 1
+      aboutImg.style.transform = `translateY(${p * 40}px) scale(1.1)`;
+    }
+  };
+  window.addEventListener("scroll", () => {
+    if (!attente) { attente = true; requestAnimationFrame(bouge); }
+  }, { passive: true });
+  bouge();
+})();
