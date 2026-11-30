@@ -63,9 +63,16 @@ const PORTFOLIO = [
   { src: "images/portfolio/tri-du-ardres-2026/ardres-10.jpg", titre: "Dossard 213", serie: P3 },
   { src: "images/portfolio/tri-du-ardres-2026/ardres-11.jpg", titre: "Dossard 277, duathlon", serie: P3 },
 
-  // Photos d'exemple, à remplacer par vos images
-  { src: "images/portfolio/photo-08.svg", titre: "Sans titre VIII", serie: P4 },
-  { src: "images/portfolio/photo-09.svg", titre: "Sans titre IX",   serie: P4 },
+  // Focus on Youn
+  { src: "images/portfolio/focus-on-youn/youn-01.jpg", titre: "Focus on Youn", serie: P4 },
+  { src: "images/portfolio/focus-on-youn/youn-02.jpg", titre: "Triptyque : le dos, la foulée, les lacets", serie: P4 },
+  { src: "images/portfolio/focus-on-youn/youn-03.jpg", titre: "Filé sous le ciel", serie: P4 },
+  { src: "images/portfolio/focus-on-youn/youn-04.jpg", titre: "Lacer ses pointes", serie: P4 },
+  { src: "images/portfolio/focus-on-youn/youn-05.jpg", titre: "Face au stade", serie: P4 },
+  { src: "images/portfolio/focus-on-youn/youn-06.jpg", titre: "La foulée", serie: P4 },
+  { src: "images/portfolio/focus-on-youn/youn-07.jpg", titre: "Pleine vitesse", serie: P4 },
+  { src: "images/portfolio/focus-on-youn/youn-08.jpg", titre: "Gorgée d'eau", serie: P4 },
+  { src: "images/portfolio/focus-on-youn/youn-09.jpg", titre: "Pause sur la piste", serie: P4 },
 ];
 
 /* Tirages en vente */
