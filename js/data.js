@@ -8,7 +8,7 @@
    ========================================================== */
 
 const SITE = {
-  email: "contact@exemple.com",       // ← votre adresse e-mail
+  email: "medusa.capture@gmail.com",
   instagram: "medusa.raw",
 };
 
