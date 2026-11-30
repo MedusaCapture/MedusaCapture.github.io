@@ -148,7 +148,7 @@ h2 { font-size: clamp(2.25rem, 5.5vw, 4.25rem); }
 .lead { margin: 0; font-size: 1.15rem; max-width: 60ch; }
 @media (max-width: 720px) { .section__head { grid-template-columns: 1fr; } }
 
-/* ---------- Portfolio : galerie pétrifiée ---------- */
+/* ---------- Portfolio ---------- */
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
 .filters button {
   font: 500 .95rem var(--body); cursor: pointer;
@@ -163,20 +163,15 @@ h2 { font-size: clamp(2.25rem, 5.5vw, 4.25rem); }
   break-inside: avoid; cursor: zoom-in; position: relative;
 }
 .gallery__item[hidden] { display: none; }
-.gallery__item img {
-  width: 100%;
-  filter: grayscale(1) contrast(1.05) brightness(.95);
-  transition: filter .9s ease;
-}
-.gallery__item:hover img, .gallery__item:focus-visible img { filter: none; }
+.gallery__item img { width: 100%; }
 .gallery__item span {
   position: absolute; left: .9rem; bottom: .7rem; color: var(--marbre);
   font-size: .9rem; opacity: 0; transition: opacity .3s;
   text-shadow: 0 1px 6px rgba(0,0,0,.5);
 }
 .gallery__item:hover span, .gallery__item:focus-visible span { opacity: 1; }
-/* Écrans tactiles : pas de survol, les photos restent en couleur */
-@media (hover: none) { .gallery__item img { filter: none; } .gallery__item span { opacity: 1; } }
+/* Écrans tactiles : pas de survol, le titre reste visible */
+@media (hover: none) { .gallery__item span { opacity: 1; } }
 
 /* ---------- Tirages ---------- */
 .shop { background: var(--vertdegris); color: var(--marbre); }
@@ -255,10 +250,11 @@ h2 { font-size: clamp(2.25rem, 5.5vw, 4.25rem); }
 .anim .section h2 { clip-path: inset(-10% 100% -20% 0); transition: clip-path 1.4s cubic-bezier(.7, 0, .2, 1); }
 .anim .section h2.is-in { clip-path: inset(-10% 0 -20% 0); }
 
-/* Portfolio : la photo arrive en couleur puis se pétrifie */
-.anim .gallery__item:not(.is-in) img { filter: none; transform: scale(1.06); }
-.anim .gallery__item img { transition: filter 2.2s ease .5s, transform 1.6s cubic-bezier(.2, .7, .2, 1); }
-.anim .gallery__item:hover img, .anim .gallery__item:focus-visible img { transition-delay: 0s; transition-duration: .9s; }
+/* Portfolio : les photos apparaissent en douceur au défilement */
+.anim .gallery__item { opacity: 0; transition: opacity 1s ease; }
+.anim .gallery__item.is-in { opacity: 1; }
+.anim .gallery__item:not(.is-in) img { transform: scale(1.06); }
+.anim .gallery__item img { transition: transform 1.6s cubic-bezier(.2, .7, .2, 1); }
 
 /* Accueil : le nom monte au chargement */
 .anim .hero h1 { animation: monte 1.4s cubic-bezier(.2, .7, .2, 1) both; }
