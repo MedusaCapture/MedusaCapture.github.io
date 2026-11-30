@@ -20,13 +20,25 @@ const P3 = "Tri-Du Ardres 2026";
 const P4 = "Focus on Youn";
 
 const PORTFOLIO = [
+  // Tri-Du Ardres 2026
+  { src: "images/portfolio/tri-du-ardres-2026/ardres-01.jpg", titre: "Concentration avant le départ", serie: P3 },
+  { src: "images/portfolio/tri-du-ardres-2026/ardres-02.jpg", titre: "Rafraîchissement en zone de transition", serie: P3 },
+  { src: "images/portfolio/tri-du-ardres-2026/ardres-03.jpg", titre: "Casque bouclé, dossard 83", serie: P3 },
+  { src: "images/portfolio/tri-du-ardres-2026/ardres-04.jpg", titre: "Sur le vélo", serie: P3 },
+  { src: "images/portfolio/tri-du-ardres-2026/ardres-05.jpg", titre: "Parc à vélos", serie: P3 },
+  { src: "images/portfolio/tri-du-ardres-2026/ardres-06.jpg", titre: "L'arbitre", serie: P3 },
+  { src: "images/portfolio/tri-du-ardres-2026/ardres-07.jpg", titre: "En tête de course", serie: P3 },
+  { src: "images/portfolio/tri-du-ardres-2026/ardres-08.jpg", titre: "Au bord du parcours", serie: P3 },
+  { src: "images/portfolio/tri-du-ardres-2026/ardres-09.jpg", titre: "Pouces levés", serie: P3 },
+  { src: "images/portfolio/tri-du-ardres-2026/ardres-10.jpg", titre: "Dossard 213", serie: P3 },
+  { src: "images/portfolio/tri-du-ardres-2026/ardres-11.jpg", titre: "Dossard 277, duathlon", serie: P3 },
+
+  // Photos d'exemple, à remplacer par vos images
   { src: "images/portfolio/photo-01.svg", titre: "Sans titre I",    serie: P1 },
   { src: "images/portfolio/photo-02.svg", titre: "Sans titre II",   serie: P1 },
   { src: "images/portfolio/photo-03.svg", titre: "Sans titre III",  serie: P1 },
   { src: "images/portfolio/photo-04.svg", titre: "Sans titre IV",   serie: P2 },
   { src: "images/portfolio/photo-05.svg", titre: "Sans titre V",    serie: P2 },
-  { src: "images/portfolio/photo-06.svg", titre: "Sans titre VI",   serie: P3 },
-  { src: "images/portfolio/photo-07.svg", titre: "Sans titre VII",  serie: P3 },
   { src: "images/portfolio/photo-08.svg", titre: "Sans titre VIII", serie: P4 },
   { src: "images/portfolio/photo-09.svg", titre: "Sans titre IX",   serie: P4 },
 ];
