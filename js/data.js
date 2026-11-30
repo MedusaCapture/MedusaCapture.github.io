@@ -21,11 +21,11 @@ const P4 = "Focus on Youn";
 
 const PORTFOLIO = [
   // Porsche club Francorchamps days 2026
+  { src: "images/portfolio/porsche-francorchamps-2026/porsche-05.jpg", titre: "Filé, dossard 146", serie: P1 },
   { src: "images/portfolio/porsche-francorchamps-2026/porsche-01.jpg", titre: "Casque et gants sur le toit", serie: P1 },
   { src: "images/portfolio/porsche-francorchamps-2026/porsche-02.jpg", titre: "Vue plongeante sur la voie des stands", serie: P1 },
   { src: "images/portfolio/porsche-francorchamps-2026/porsche-03.jpg", titre: "Phares allumés sous les sapins", serie: P1 },
   { src: "images/portfolio/porsche-francorchamps-2026/porsche-04.jpg", titre: "Sortie des stands", serie: P1 },
-  { src: "images/portfolio/porsche-francorchamps-2026/porsche-05.jpg", titre: "Filé, dossard 146", serie: P1 },
   { src: "images/portfolio/porsche-francorchamps-2026/porsche-06.jpg", titre: "GT3 RS, dossard 104", serie: P1 },
   { src: "images/portfolio/porsche-francorchamps-2026/porsche-07.jpg", titre: "Trois 356 côte à côte", serie: P1 },
   { src: "images/portfolio/porsche-francorchamps-2026/porsche-08.jpg", titre: "En file dans le virage", serie: P1 },
