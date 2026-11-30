@@ -64,7 +64,7 @@ const PORTFOLIO = [
   { src: "images/portfolio/tri-du-ardres-2026/ardres-11.jpg", titre: "Dossard 277, duathlon", serie: P3 },
 
   // Focus on Youn
-  { src: "images/portfolio/focus-on-youn/youn-01.jpg", titre: "Focus on Youn", serie: P4 },
+  { src: "images/portfolio/focus-on-youn/youn-01.jpg", titre: "En pleine course", serie: P4 },
   { src: "images/portfolio/focus-on-youn/youn-02.jpg", titre: "Triptyque : le dos, la foulée, les lacets", serie: P4 },
   { src: "images/portfolio/focus-on-youn/youn-03.jpg", titre: "Filé sous le ciel", serie: P4 },
   { src: "images/portfolio/focus-on-youn/youn-04.jpg", titre: "Lacer ses pointes", serie: P4 },
