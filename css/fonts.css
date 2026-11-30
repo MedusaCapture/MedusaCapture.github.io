@@ -1,0 +1,13 @@
+/* Police des titres : Elochia (Artiveko).
+   Les fichiers Elochia-Regular.otf et Elochia-Italic.otf vont dans le dossier /fonts.
+   Tant qu'ils sont absents, les titres s'affichent en Gloock. */
+@font-face {
+  font-family: "Elochia";
+  src: url("../fonts/Elochia-Regular.otf") format("opentype");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Elochia";
+  src: url("../fonts/Elochia-Italic.otf") format("opentype");
+  font-weight: 400; font-style: italic; font-display: swap;
+}
