@@ -102,14 +102,21 @@
   });
 
   const filters = $(".filters");
-  const series = ["Tout", ...new Set(PORTFOLIO.map((p) => p.serie))];
+  const projets = typeof PROJETS !== "undefined" ? PROJETS : [];
+  const series = ["Tout", ...new Set([...projets, ...PORTFOLIO.map((p) => p.serie)])];
+  const vide = $("#gallery-empty");
   series.forEach((s, i) => {
     const b = document.createElement("button");
     b.textContent = s;
     b.setAttribute("aria-pressed", i === 0);
     b.addEventListener("click", () => {
       filters.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
-      gallery.querySelectorAll(".gallery__item").forEach((it) => (it.hidden = s !== "Tout" && it.dataset.serie !== s));
+      let n = 0;
+      gallery.querySelectorAll(".gallery__item").forEach((it) => {
+        it.hidden = s !== "Tout" && it.dataset.serie !== s;
+        if (!it.hidden) n++;
+      });
+      vide.hidden = n > 0;
     });
     filters.appendChild(b);
   });

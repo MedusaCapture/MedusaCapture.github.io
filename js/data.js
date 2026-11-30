@@ -25,6 +25,11 @@ const P1 = "Porsche club Francorchamps days 2026";
 const P2 = "Duathlon Thiennes 2026";
 const P3 = "Tri-Du Ardres 2026";
 const P4 = "Focus on Youn";
+const P5 = "Hors-série : Roadtrip Islande";
+
+/* Ordre des filtres au-dessus de la galerie. Un projet sans photo apparaît quand même,
+   avec un message « photos à venir ». */
+const PROJETS = [P1, P2, P3, P4, P5];
 
 const PORTFOLIO = [
   // Porsche club Francorchamps days 2026
