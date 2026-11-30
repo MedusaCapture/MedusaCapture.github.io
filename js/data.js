@@ -38,6 +38,18 @@ const PORTFOLIO = [
   { src: "images/portfolio/porsche-francorchamps-2026/porsche-08.jpg", titre: "En file dans le virage", serie: P1 },
   { src: "images/portfolio/porsche-francorchamps-2026/porsche-09.jpg", titre: "Vue d'en haut, dossard 114", serie: P1 },
 
+  // Duathlon Thiennes 2026
+  { src: "images/portfolio/duathlon-thiennes-2026/thiennes-01.jpg", titre: "Passage de la ligne d'arrivée, dossard 398", serie: P2 },
+  { src: "images/portfolio/duathlon-thiennes-2026/thiennes-02.jpg", titre: "Le souffle après l'effort", serie: P2 },
+  { src: "images/portfolio/duathlon-thiennes-2026/thiennes-03.jpg", titre: "Sous l'arche, dossard 58", serie: P2 },
+  { src: "images/portfolio/duathlon-thiennes-2026/thiennes-04.jpg", titre: "Dossard 104 en transition", serie: P2 },
+  { src: "images/portfolio/duathlon-thiennes-2026/thiennes-05.jpg", titre: "Passage devant l'église", serie: P2 },
+  { src: "images/portfolio/duathlon-thiennes-2026/thiennes-06.jpg", titre: "Dossard 017, à vélo", serie: P2 },
+  { src: "images/portfolio/duathlon-thiennes-2026/thiennes-07.jpg", titre: "Flandre Lys dans la course", serie: P2 },
+  { src: "images/portfolio/duathlon-thiennes-2026/thiennes-08.jpg", titre: "Coude à coude, dossards 204 et 135", serie: P2 },
+  { src: "images/portfolio/duathlon-thiennes-2026/thiennes-09.jpg", titre: "Dans la foule", serie: P2 },
+  { src: "images/portfolio/duathlon-thiennes-2026/thiennes-10.jpg", titre: "Sous la pluie, dossard 046", serie: P2 },
+
   // Tri-Du Ardres 2026
   { src: "images/portfolio/tri-du-ardres-2026/ardres-01.jpg", titre: "Concentration avant le départ", serie: P3 },
   { src: "images/portfolio/tri-du-ardres-2026/ardres-02.jpg", titre: "Rafraîchissement en zone de transition", serie: P3 },
@@ -52,8 +64,6 @@ const PORTFOLIO = [
   { src: "images/portfolio/tri-du-ardres-2026/ardres-11.jpg", titre: "Dossard 277, duathlon", serie: P3 },
 
   // Photos d'exemple, à remplacer par vos images
-  { src: "images/portfolio/photo-04.svg", titre: "Sans titre IV",   serie: P2 },
-  { src: "images/portfolio/photo-05.svg", titre: "Sans titre V",    serie: P2 },
   { src: "images/portfolio/photo-08.svg", titre: "Sans titre VIII", serie: P4 },
   { src: "images/portfolio/photo-09.svg", titre: "Sans titre IX",   serie: P4 },
 ];
